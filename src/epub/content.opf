@@ -37,6 +37,8 @@
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
+		<meta id="collection-1" property="belongs-to-collection">Bokklubben World Library</meta>
+		<meta property="collection-type" refines="#collection-1">set</meta>
 		<meta property="schema:abstract">An epileptic prince becomes entangled in Russian high society.</meta>
 		<dc:description>
 			&lt;p&gt;Acclaimed by the 20th-century Russian critic Mikhail Bakhtin for its “polyphony” (a literary concept introduced by Bakhtin to describe a plurality of voices within a narrative), &lt;i&gt;The Idiot&lt;/i&gt; is regarded by modern critics as one of &lt;a href="https://standardebooks.org/ebooks/fyodor-dostoevsky"&gt;Dostoevsky’s&lt;/a&gt; most experimental and artistically uneven novels.&lt;/p&gt;
